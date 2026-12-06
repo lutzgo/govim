@@ -101,6 +101,7 @@ in {
     ../languages/go.nix
     ../languages/org.nix
     ../languages/typst.nix
+    ../languages/sql.nix
     ../assistant/opencode.nix
   ];
 
@@ -140,7 +141,6 @@ in {
       yaml.enable = true;
       toml.enable = true;
       json.enable = true;
-      sql.enable = true;
       terraform.enable = true;
       hcl.enable = true;
 

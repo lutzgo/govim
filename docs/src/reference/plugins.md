@@ -95,7 +95,7 @@ Each language enables: treesitter grammar + LSP server + formatter.
 | YAML | yaml-language-server | — | — |
 | TOML | taplo | taplo | — |
 | JSON | vscode-json-languageserver | — | — |
-| SQL | sqls | — | — |
+| SQL | sqls | sqlfluff (only in projects with a `.sqlfluff`) | sqls never formats: it is not Jinja-aware and breaks dbt models |
 | Terraform | terraform-ls | — | — |
 | HCL | terraform-ls | — | — |
 
