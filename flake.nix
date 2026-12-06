@@ -168,7 +168,7 @@
     # ------------------------------------------------------------------
     homeManagerModules = {
       default = import ./modules/home-manager.nix {inherit self;};
-      nvf = nvf.homeManagerModules.default;
+      nvf = nvf.homeModules.default;
     };
     nixosModules.nvf = nvf.nixosModules.default;
 
